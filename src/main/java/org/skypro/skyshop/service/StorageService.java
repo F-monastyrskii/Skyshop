@@ -1,4 +1,4 @@
-package org.skypro.skyshop.model.service;
+package org.skypro.skyshop.service;
 
 import org.skypro.skyshop.model.article.Article;
 import org.skypro.skyshop.model.product.DiscountedProduct;
@@ -25,7 +25,9 @@ public class StorageService {
         return new ArrayList<>(availableProducts.values());
     }
 
-    public Optional<Product> getProductById(UUID id) {return Optional.ofNullable(availableProducts.get(id));}
+    public Optional<Product> getProductById(UUID id) {
+        return Optional.ofNullable(availableProducts.get(id));
+    }
 
 
     public Collection<Article> getAllArticles() {
